@@ -127,7 +127,6 @@ function locMain() {
       }
     });
     sidebarToggle.addEventListener("click", () => {
-      console.log(sidebarToggle.checked);
       const expanded = sidebarToggle.getAttribute("aria-expanded") === "true";
       sidebarToggle.setAttribute("aria-expanded", String(!expanded));
       // The baked-in pydata-sphinx-theme.js attempts to put the focus on the first menu
@@ -256,6 +255,16 @@ function alter_repo_href() {
   }
 }
 
+function alter_toc_padding() {
+  //Prevents the table of contents sidebar from being
+  //behind the header, esp on mobile view
+  const header = document.querySelector("header");
+  const hheight = getComputedStyle(header).height;
+  const top_padding = `${parseFloat(hheight) + 10}px`;
+  const toc = document.querySelector(".bd-sidebar-secondary");
+  toc.style.paddingTop = top_padding;
+}
+
 // // Don't allow Sphinx to steal the focus from the toggle button
 // function prevent_theft() {
 //   const toggle = document.querySelector(".primary-toggle");
@@ -285,11 +294,14 @@ function alter_repo_href() {
 // }
 
 document.addEventListener("DOMContentLoaded", (event) => {
-  console.log("DOM loaded");
   locMain();
   alter_code_button();
   alter_repo_href();
   //   prevent_theft();
+});
+
+window.addEventListener("load", (event) => {
+  alter_toc_padding();
 });
 
 // // === Catch all focus attempts ===

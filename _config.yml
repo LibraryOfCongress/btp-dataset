@@ -49,6 +49,9 @@ sphinx:
   config:
     html_theme_options:
       repository_provider: "https://github.com"
+    html_js_files:
+      - - https://assets.adobedtm.com/f94f5647937d/624e2240e90d/launch-0610ec681aff.min.js
+        - async: async
     html_context:
       github_url: https://github.com/LibraryOfCongress
       github_repo: btp-dataset

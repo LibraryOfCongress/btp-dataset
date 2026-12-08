@@ -1,16 +1,38 @@
+:root {
+  --icon-color-default: #000000;
+  --icon-color-bright: #fc4c02;
+  --icon-color-subtle: #666666;
+  --icon-color-default-dkmode: #ffffff;
+  --icon-color-bright-dkmode: #fc4c02;
+  --icon-color-subtle-dkmode: #aaaaaa;
+}
+
 h1 {
   text-align: center;
 }
 
 .icon {
-  color: #000;
+  color: var(--icon-color-default);
 }
 .icon.total_records,
 .icon.total_files {
-  color: #fc4c02;
+  color: var(--icon-color-bright);
 }
 .icon.total_size {
-  color: #666;
+  color: var(--icon-color-subtle);
+}
+
+@media (prefers-color-scheme: dark) {
+  .icon {
+    color: var(--icon-color-default-dkmode);
+  }
+  .icon.total_records,
+  .icon.total_files {
+    color: var(--icon-color-bright-dkmode);
+  }
+  .icon.total_size {
+    color: var(--icon-color-subtle-dkmode);
+  }
 }
 
 .grid.icons ul {
@@ -35,6 +57,11 @@ h1 {
   padding: 0;
   display: block;
   width: 7em;
+}
+
+.chart-wrapper {
+  padding: 0 20px 10px 30px;
+  background-color: white;
 }
 
 p.chart-data {

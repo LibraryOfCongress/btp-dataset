@@ -1,8 +1,9 @@
 :root {
+  color-scheme: light dark;
   --text-base-darkest: #1b1b1b;
   --text-base-lightest: #f0f0f0;
-  --text-primary: #005ea2;
-  --text-primary-dark: #1a4480;
+  --text-primary: light-dark(#005ea2, #48b2ff);
+  --text-primary-dark: light-dark(#1a4480, #298bd3);
   --text-primary-lighter: #d9e8f6;
   --text-primary-light: #73b3e7;
   --bg-base-lightest: #f0f0f0;
@@ -14,6 +15,7 @@
   --bg-base-darkest: #1b1b1b;
   --bg-primary: #005ea2;
   --bg-primary-dark: #1a4480;
+  --bg-footer: light-dark(var(--bg-base-lightest), var(--bg-base-darkest));
 }
 
 a,
@@ -151,7 +153,7 @@ button.sidebar-toggle:focus-visible {
 }
 
 .loc-footer {
-  background: var(--bg-base-lightest);
+  background: var(--bg-footer);
   padding: 12px 0;
   text-align: center;
   font-size: 0.9rem;
@@ -161,6 +163,7 @@ button.sidebar-toggle:focus-visible {
 }
 .loc-footer .loc-footer-nav-list {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   list-style: none;

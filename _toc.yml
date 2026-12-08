@@ -1,6 +1,6 @@
 format: jb-book
 root: 01_at_a_glance.md
-title: test
+title: By the People Comprehensive Transcription Data Package
 parts:
   - caption: ""
     chapters:

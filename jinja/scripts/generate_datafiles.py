@@ -106,7 +106,7 @@ def mk_btp_agg_bar_h_top_20_terms(enhanced_df):
 
 
 def mk_btp_agg_vbar_words_per_doc(enhanced_df):
-    max_count = enhanced_df["doc_term_count"].max()
+    max_count = enhanced_df["doc_word_count"].max()
     ceiling = int(np.ceil(max_count / 100)) * 100
     bins = [0, 1] + list(range(100, ceiling + 100, 100))
     labels = ["0", "1-99"] + [f"{i}-{i + 99}" for i in range(100, ceiling, 100)]

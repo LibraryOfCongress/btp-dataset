@@ -10,9 +10,9 @@ This dataset as CSV, JSON, and Parquet. Excel may have trouble opening and displ
 
 ### 1. Download from loc.gov
 This dataset is available for download in three formats, as ZIP files, at [By the People comprehensive transcription data package](https://loc.gov/item/2026395156). 
-- [2026395156_csv.zip](https://tile.loc.gov/storage-services/master/gdc/gdcdatasets/2026395156/2026395156_csv.zip) - 239 MB (1.2 GB uncompressed)
-- [2026395156_json.zip](https://tile.loc.gov/storage-services/master/gdc/gdcdatasets/2026395156/2026395156_json.zip) - 251 MB (1.6 GB compressed)
-- [2026395156_parquet.zip](https://tile.loc.gov/storage-services/master/gdc/gdcdatasets/2026395156/2026395156_parquet.zip) - 186 MB (195 MB compressed)
+- [2026395156_csv.zip](https://tile.loc.gov/storage-services/master/gdc/gdcdatasets/2026395156/2026395156_csv.zip) - 233 MB (1.1 GB uncompressed)
+- [2026395156_json.zip](https://tile.loc.gov/storage-services/master/gdc/gdcdatasets/2026395156/2026395156_json.zip) - 246 MB (1.5 GB uncompressed)
+- [2026395156_parquet.zip](https://tile.loc.gov/storage-services/master/gdc/gdcdatasets/2026395156/2026395156_parquet.zip) - 186 MB (195 MB uncompressed)
 
 ### 2. Download using Jupyter notebook tutorial
 See the {doc}`tutorial/01_introduction` to begin a tutorial to that includes downloading and analyzing the transcriptions using Python. 

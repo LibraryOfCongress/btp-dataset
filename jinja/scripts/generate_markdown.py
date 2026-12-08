@@ -126,7 +126,7 @@ def chart_accssblty_wrapper(chart_html, title):
     """
     aria_describedby = title.lower().replace(" ", "-").replace("?", "")
     return (
-        '<div class="chart-accessibility-wrapper" aria-hidden="true" role="figure" '
+        '<div class="chart-wrapper" aria-hidden="true" role="figure" '
         f'aria-label="Chart titled {title}" aria-describedby="{aria_describedby}">'
         f"{chart_html}</div>"
     )
